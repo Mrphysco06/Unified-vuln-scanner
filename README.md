@@ -1,4 +1,4 @@
-Unified Web Vulnerability Scanner
+#Unified Web Vulnerability Scanner
 A report aggregator for web vulnerability scanning. It runs (or reads the output of) several open-source scanners and merges everything into one de-duplicated, severity-ranked report in HTML, JSON and CSV.
 
 Built as a project for Ethical Hacking and Penetration Testing.
